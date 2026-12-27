@@ -1,0 +1,6 @@
+{
+  "name": "SIM-RME Mini — Pembelajaran OOP",
+  "description": "Simulator interaktif dan modul kode PHP untuk Sistem Informasi Manajemen Rekam Medis Sederhana (SIM-RME Mini) berbasis Pemrograman Berorientasi Objek (OOP).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
